@@ -709,11 +709,6 @@
                                                 </ctrl2:FrostyAutoSizedGridView>
                                             </ListView.View>
                                         </ListView>
-
-                                        <TextBlock HorizontalAlignment="Right"
-                                                   Margin="0,2.5,28,0"
-                                                   Text="{Binding Path=Items.Count, ElementName=LoadedPluginsList, StringFormat='{}{0:N0} plugin(s)'}"
-                                                   VerticalAlignment="Top" />
                                     </Grid>
                                 </Grid>
 
