@@ -275,12 +275,12 @@ namespace FrostyEditor
                 {
                     AssetEntry ebx = App.AssetManager.GetEbxEntry(tabId) ?? App.AssetManager.GetCustomAssetEntry("legacy", tabId);
 
-                    state = "Viewing " + ebx.Filename;
+                    state = "Viewing";
                     if (ebx.IsDirty && ProfilesLibrary.EnableExecution)
-                        state = "Editing " + ebx.Filename;
+                        state = "Editing"; 
                 }
                 else
-                    state = header;
+                    state = "In the Editor";
             }
 
             App.UpdateDiscordRPC(state);

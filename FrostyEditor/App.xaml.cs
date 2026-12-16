@@ -140,7 +140,7 @@ namespace FrostyEditor
                 if (ProfilesLibrary.EnableExecution)
                 {
                     discordPresence.smallImageKey = "frostyprojectsmall";
-                    discordPresence.smallImageText = (App.Current.MainWindow as MainWindow)?.Project.DisplayName.Replace(".fbproject", "");
+                    discordPresence.smallImageText = "Editing a project";
                 }
                 else
                 {
