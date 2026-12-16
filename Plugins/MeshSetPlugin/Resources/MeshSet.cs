@@ -11,7 +11,7 @@ using FrostySdk.Resources;
 
 namespace MeshSetPlugin.Resources
 {
-    internal class MeshContainer
+    public class MeshContainer
     {
         public class RelocPtr
         {
